@@ -157,6 +157,7 @@ Keywords[nl]=Sieve;ManageSieve;e-mailfilter;mail;script;
 Keywords[pt_BR]=Sieve;ManageSieve;filtro de e-mail;e-mail;script;
 Keywords[ru]=Sieve;ManageSieve;почтовый фильтр;почта;сценарий;
 Keywords[sk]=Sieve;ManageSieve;emailový filter;pošta;skript;
+Keywords[sl]=Sieve;ManageSieve;filter e-pošte;e-pošta;skript;
 Keywords[tr]=Sieve;ManageSieve;email filter;mail;script;e-posta süzgeci;posta;betik;komut dosyası;Sieve yöneticisi;
 Keywords[uk]=Sieve;ManageSieve;email filter;mail;script;фільтр;фільтр пошти;пошта;скрипт;
 InitialPreference=10
