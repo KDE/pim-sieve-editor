@@ -160,6 +160,7 @@ Keywords[sk]=Sieve;ManageSieve;emailový filter;pošta;skript;
 Keywords[sl]=Sieve;ManageSieve;filter e-pošte;e-pošta;skript;
 Keywords[tr]=Sieve;ManageSieve;email filter;mail;script;e-posta süzgeci;posta;betik;komut dosyası;Sieve yöneticisi;
 Keywords[uk]=Sieve;ManageSieve;email filter;mail;script;фільтр;фільтр пошти;пошта;скрипт;
+Keywords[zh_TW]=Sieve;管理 Sieve;郵件過濾;信件過濾;文稿;
 InitialPreference=10
 SingleMainWindow=true
 Version=1.5
