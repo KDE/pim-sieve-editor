@@ -17,6 +17,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <QEvent>
 #include <QStackedWidget>
@@ -75,7 +76,11 @@ SieveEditorMainWidget::~SieveEditorMainWidget()
     disconnect(mScriptManagerWidget, &SieveEditorScriptManagerWidget::updateButtons, this, &SieveEditorMainWidget::updateButtons);
     KConfigGroup myGroup(KSharedConfig::openStateConfig(), QLatin1StringView(mySieveEditorMainWidgetConfigGroupName));
     myGroup.writeEntry("mainSplitter", sizes());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    myGroup.syncNow();
+#else
     myGroup.sync();
+#endif
 }
 
 void SieveEditorMainWidget::slotInsertBlockCode(const QString &str)

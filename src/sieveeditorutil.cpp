@@ -10,6 +10,7 @@
 #include "sieveeditorsavepasswordjob.h"
 
 #include <KConfig>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 
@@ -94,7 +95,11 @@ void SieveEditorUtil::writeServerSieveConfig(const QList<SieveServerConfig> &lst
         writeSieveSettings(cfg, conf, i);
         ++i;
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    cfg->syncNow();
+#else
     cfg->sync();
+#endif
     cfg->reparseConfiguration();
 }
 
@@ -165,7 +170,11 @@ void SieveEditorUtil::addServerSieveConfig(const SieveEditorUtil::SieveServerCon
     const QStringList groups = cfg->groupList().filter(re);
 
     writeSieveSettings(cfg, conf, groups.count());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    cfg->syncNow();
+#else
     cfg->sync();
+#endif
 }
 
 QDebug operator<<(QDebug d, const SieveEditorUtil::SieveServerConfig &settings)
