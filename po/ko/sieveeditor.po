@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-11-22 00:35+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -312,12 +312,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "도구 > IMAP 설정 가져오기"
 
-#: sieveeditormainwidget.cpp:640
+#: sieveeditormainwidget.cpp:645
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "스크립트가 변경되었습니다. 닫기 전에 저장하시겠습니까?"
 
-#: sieveeditormainwidget.cpp:641
+#: sieveeditormainwidget.cpp:646
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"

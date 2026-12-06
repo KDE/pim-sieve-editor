@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pim-sieve-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-10-09 10:20+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -311,12 +311,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "כלים > ייבוא הגדרות IMAP"
 
-#: sieveeditormainwidget.cpp:640
+#: sieveeditormainwidget.cpp:645
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "הסקריפט השתנה. לשמור לפני הסגירה?"
 
-#: sieveeditormainwidget.cpp:641
+#: sieveeditormainwidget.cpp:646
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
