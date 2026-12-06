@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: sieveeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:15+0000\n"
-"PO-Revision-Date: 2026-10-12 11:32+0300\n"
+"PO-Revision-Date: 2026-12-05 21:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -402,7 +402,7 @@ msgstr "Yazım Denetimi Yap…"
 #, kde-format
 msgctxt "@action"
 msgid "Check Syntax"
-msgstr "Sözdizimi Denetle"
+msgstr "Söz Dizimini Denetle"
 
 #: sieveeditormainwindow.cpp:281
 #, kde-format
