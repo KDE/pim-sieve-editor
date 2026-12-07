@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-08-30 22:59+0300\n"
+"PO-Revision-Date: 2026-11-05 13:07+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -233,7 +233,7 @@ msgstr "Muokkain"
 #: sieveeditorconfiguredialog.cpp:79
 #, kde-format
 msgid "Accessibility"
-msgstr ""
+msgstr "Esteettömyys"
 
 #: sieveeditorconfiguredialog.cpp:96
 #, kde-format
@@ -267,7 +267,7 @@ msgstr "Poista Sieve-palvelin"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Speech To Text"
-msgstr ""
+msgstr "Käytä puhesynteesiä"
 
 #: sieveeditoremptytabwidgetlabel.cpp:24
 #, kde-format
