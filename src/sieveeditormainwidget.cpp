@@ -10,7 +10,9 @@
 #include "sieveeditorpagewidget.h"
 #include "sieveeditorscriptmanagerwidget.h"
 #include "sieveeditortabwidget.h"
+#if HAVE_TEXT_AUTOGENERATE_TEXT
 #include <TextAutoGenerateText/TextAutoGenerateManager>
+#endif
 
 #include <KColorScheme>
 #include <KConfigGroup>
