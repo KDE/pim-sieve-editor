@@ -67,7 +67,7 @@ int main(int argc, char **argv)
     aboutData.processCommandLine(&parser);
 
 #if WITH_KUSERFEEDBACK
-    if (parser.isSet(commandLineParser.optionParserFromEnum(SieveEditorCommandLineParser::OptionParser::FeedBack))) {
+    if (parser.isSet(SieveEditorCommandLineParser::optionParserFromEnum(SieveEditorCommandLineParser::OptionParser::FeedBack))) {
         QTextStream(stdout) << UserFeedBackManager::self()->userFeedbackProvider()->describeDataSources() << '\n';
         return 0;
     }
