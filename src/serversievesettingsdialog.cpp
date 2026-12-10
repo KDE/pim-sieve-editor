@@ -25,11 +25,10 @@ ServerSieveSettingsDialog::ServerSieveSettingsDialog(QWidget *parent)
     setWindowTitle(i18nc("@title:window", "Add Sieve Server"));
 
     auto w = new QWidget;
-    auto lay = new QVBoxLayout;
+    auto lay = new QVBoxLayout(w);
     connect(mServerSieveSettings, &ServerSieveSettings::enableOkButton, this, &ServerSieveSettingsDialog::slotEnableButtonOk);
     lay->addWidget(mServerSieveSettings);
     lay->setContentsMargins({});
-    w->setLayout(lay);
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->addWidget(w);
 

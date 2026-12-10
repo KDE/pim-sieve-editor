@@ -22,8 +22,6 @@ public:
     explicit SieveEditorBookmarks(SieveEditorMainWindow *mainWindow, KActionCollection *collection, QMenu *menu, QObject *parent = nullptr);
     ~SieveEditorBookmarks() override;
 
-    QMenu *menu() const;
-
     void openBookmark(const KBookmark &bm, Qt::MouseButtons mb, Qt::KeyboardModifiers km) override;
 
     [[nodiscard]] QString currentTitle() const override;
@@ -35,6 +33,5 @@ Q_SIGNALS:
 private:
     KBookmarkManager *m_bookmarkManager = nullptr;
     KBookmarkMenu *mBookmarkMenu = nullptr;
-    QMenu *const mMenu;
     SieveEditorMainWindow *const mMainWindow;
 };

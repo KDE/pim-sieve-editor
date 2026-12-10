@@ -15,7 +15,6 @@
 
 SieveEditorBookmarks::SieveEditorBookmarks(SieveEditorMainWindow *mainWindow, KActionCollection *collection, QMenu *menu, QObject *parent)
     : QObject(parent)
-    , mMenu(menu)
     , mMainWindow(mainWindow)
 {
     QString bookmarkFile = QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("sieveeditor/bookmarks.xml"));
@@ -28,18 +27,13 @@ SieveEditorBookmarks::SieveEditorBookmarks(SieveEditorMainWindow *mainWindow, KA
 
     m_bookmarkManager = new KBookmarkManager(bookmarkFile, this);
 
-    mBookmarkMenu = new KBookmarkMenu(m_bookmarkManager, this, mMenu);
-    collection->addActions(mMenu->actions());
+    mBookmarkMenu = new KBookmarkMenu(m_bookmarkManager, this, menu);
+    collection->addActions(menu->actions());
 }
 
 SieveEditorBookmarks::~SieveEditorBookmarks()
 {
     delete mBookmarkMenu;
-}
-
-QMenu *SieveEditorBookmarks::menu() const
-{
-    return mMenu;
 }
 
 void SieveEditorBookmarks::openBookmark(const KBookmark &bm, [[maybe_unused]] Qt::MouseButtons mb, [[maybe_unused]] Qt::KeyboardModifiers km)

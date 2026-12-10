@@ -22,10 +22,7 @@ SieveEditorConfigureServerWidget::SieveEditorConfigureServerWidget(QWidget *pare
     slotItemSelectionChanged();
 }
 
-SieveEditorConfigureServerWidget::~SieveEditorConfigureServerWidget()
-{
-    delete ui;
-}
+SieveEditorConfigureServerWidget::~SieveEditorConfigureServerWidget() = default;
 
 void SieveEditorConfigureServerWidget::readConfig()
 {

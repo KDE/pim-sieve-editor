@@ -7,6 +7,7 @@
 #pragma once
 
 #include <QWidget>
+#include <memory>
 
 namespace Ui
 {
@@ -30,5 +31,5 @@ private:
     void slotDeleteServer();
     void slotItemSelectionChanged();
 
-    Ui::SieveEditorConfigureServerWidget *const ui;
+    const std::unique_ptr<Ui::SieveEditorConfigureServerWidget> ui;
 };
