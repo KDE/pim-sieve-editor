@@ -9,7 +9,6 @@ target_link_libraries(
     Qt::Widgets
     KPim6::MailTransport
     KF6::I18n
-    KF6::ConfigGui
     KPim6::KSieveUi
     libsieveeditor
 )
@@ -23,7 +22,6 @@ target_link_libraries(
     Qt::Test
     KPim6::MailTransport
     KF6::I18n
-    KF6::ConfigGui
     KPim6::KSieveUi
     libsieveeditor
 )
