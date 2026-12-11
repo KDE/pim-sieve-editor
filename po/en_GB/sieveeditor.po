@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-11 01:07+0000\n"
 "PO-Revision-Date: 2024-11-23 12:12+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -253,12 +253,12 @@ msgctxt "@action:button"
 msgid "Import Sieve Settings…"
 msgstr "Import Sieve Settings…"
 
-#: sieveeditorconfigureserverwidget.cpp:58
+#: sieveeditorconfigureserverwidget.cpp:55
 #, kde-format
 msgid "Do you want to remove this server '%1'?"
 msgstr "Do you want to remove this server '%1'?"
 
-#: sieveeditorconfigureserverwidget.cpp:59
+#: sieveeditorconfigureserverwidget.cpp:56
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Sieve Server"
@@ -314,12 +314,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "Tools > Import IMAP settings"
 
-#: sieveeditormainwidget.cpp:645
+#: sieveeditormainwidget.cpp:647
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "Script was modified. Do you want to save before closing?"
 
-#: sieveeditormainwidget.cpp:646
+#: sieveeditormainwidget.cpp:648
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
