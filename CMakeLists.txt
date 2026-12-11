@@ -20,8 +20,8 @@ set(SIEVEEDITOR_RELEASE_VERSION_DATE "27.03.10") # yy.MM.dd
 # Use true if stable version => we will check specific version
 set(SIEVEEDITOR_STABLE_VERSION false)
 
-set(KF_MIN_VERSION "6.30.0")
-set(QT_REQUIRED_VERSION "6.9.0")
+set(KF_MIN_VERSION "6.31.0")
+set(QT_REQUIRED_VERSION "6.10.0")
 set(QT6KEYCHAIN_LIB_VERSION "0.15.0")
 
 find_package(ECM ${KF_MIN_VERSION} REQUIRED NO_MODULE)
@@ -191,9 +191,7 @@ if(USE_DBUS)
     set(WITH_DBUS TRUE)
     find_package(KF6DBusAddons ${KF_MIN_VERSION} CONFIG REQUIRED)
 else()
-    if(Qt6Gui_VERSION VERSION_GREATER_EQUAL "6.10.0")
-        find_package(Qt6GuiPrivate ${QT_REQUIRED_VERSION} REQUIRED NO_MODULE)
-    endif()
+    find_package(Qt6GuiPrivate ${QT_REQUIRED_VERSION} REQUIRED NO_MODULE)
     find_package(KDSingleApplication-qt6 CONFIG REQUIRED)
 endif()
 
