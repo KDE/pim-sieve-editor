@@ -30,7 +30,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char mySieveEditorMainWidgetConfigGroupName[] = "SieveEditorMainWidget";
+constexpr auto mySieveEditorMainWidgetConfigGroupName = "SieveEditorMainWidget"_L1;
 }
 SieveEditorMainWidget::SieveEditorMainWidget(KActionCollection *ac, QWidget *parent)
     : QSplitter(parent)
@@ -68,7 +68,7 @@ SieveEditorMainWidget::SieveEditorMainWidget(KActionCollection *ac, QWidget *par
     addWidget(mScriptManagerWidget);
     setChildrenCollapsible(false);
     const QList<int> splitterSizes{80, 20};
-    const KConfigGroup myGroup(KSharedConfig::openStateConfig(), QLatin1StringView(mySieveEditorMainWidgetConfigGroupName));
+    const KConfigGroup myGroup(KSharedConfig::openStateConfig(), mySieveEditorMainWidgetConfigGroupName);
     setSizes(myGroup.readEntry("mainSplitter", splitterSizes));
     updateStackedWidget();
 }
@@ -76,7 +76,7 @@ SieveEditorMainWidget::SieveEditorMainWidget(KActionCollection *ac, QWidget *par
 SieveEditorMainWidget::~SieveEditorMainWidget()
 {
     disconnect(mScriptManagerWidget, &SieveEditorScriptManagerWidget::updateButtons, this, &SieveEditorMainWidget::updateButtons);
-    KConfigGroup myGroup(KSharedConfig::openStateConfig(), QLatin1StringView(mySieveEditorMainWidgetConfigGroupName));
+    KConfigGroup myGroup(KSharedConfig::openStateConfig(), mySieveEditorMainWidgetConfigGroupName);
     myGroup.writeEntry("mainSplitter", sizes());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     myGroup.syncNow();

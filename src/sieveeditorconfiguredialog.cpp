@@ -31,7 +31,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char mySieveEditorConfigureDialog[] = "SieveEditorConfigureDialog";
+constexpr auto mySieveEditorConfigureDialog = "SieveEditorConfigureDialog"_L1;
 }
 
 SieveEditorConfigureDialog::SieveEditorConfigureDialog(QWidget *parent)
@@ -130,7 +130,7 @@ void SieveEditorConfigureDialog::saveServerSieveConfig()
 
 void SieveEditorConfigureDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(mySieveEditorConfigureDialog), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, mySieveEditorConfigureDialog, QSize(600, 400));
 }
 
 #include "moc_sieveeditorconfiguredialog.cpp"

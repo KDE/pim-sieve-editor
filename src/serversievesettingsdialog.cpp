@@ -12,10 +12,11 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myServerSieveSettingsDialog[] = "ServerSieveSettingsDialog";
+constexpr auto myServerSieveSettingsDialog = "ServerSieveSettingsDialog"_L1;
 }
 
 ServerSieveSettingsDialog::ServerSieveSettingsDialog(QWidget *parent)
@@ -48,7 +49,7 @@ ServerSieveSettingsDialog::~ServerSieveSettingsDialog() = default;
 
 void ServerSieveSettingsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myServerSieveSettingsDialog), QSize(450, 350));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myServerSieveSettingsDialog, QSize(450, 350));
 }
 
 void ServerSieveSettingsDialog::slotEnableButtonOk(bool b)
