@@ -6,7 +6,6 @@ Dependencies:
    'require':
     'frameworks/extra-cmake-modules': '@latest-kf6'
     'frameworks/kuserfeedback': '@latest-kf6'
-    'pim/kimap': '@same'
     'pim/kmailtransport': '@same'
     'pim/libksieve': '@same'
     'pim/pimcommon': '@same'
