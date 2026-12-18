@@ -162,6 +162,7 @@
           <li xml:lang="ca">Corregeix «importwizard» (en algun cas no finalitzava)</li>
           <li xml:lang="ca-valencia">Corregix «importwizard» (en algun cas no finalitzava)</li>
           <li xml:lang="cs">Oprava průvodce importem (v některých případech se nedokončil)</li>
+          <li xml:lang="de">Fehler des Importassistenten behoben (in manchen Fällen konnte der Import nicht abgeschlossen werden)</li>
           <li xml:lang="es">Se ha corregido el asistente de importación (en algún caso no finalizaba).</li>
           <li xml:lang="eu">«importwizar» konpondu (kasu batzuetan ez zen amaitzen)</li>
           <li xml:lang="fi">Korjattu importwizard (joskus ei päässyt loppuun)</li>
@@ -203,6 +204,7 @@
           <li xml:lang="ca">Afegeix la implementació de pregunta ràpida.</li>
           <li xml:lang="ca-valencia">Afig la implementació de pregunta ràpida.</li>
           <li xml:lang="cs">Přidat podporu pro rychlé dotazy pomocí AI.</li>
+          <li xml:lang="de">Unterstützung für KI-Schnellfragen hinzugefügt.</li>
           <li xml:lang="es">Añadir compatibilidad con pregunta rápida de IA.</li>
           <li xml:lang="eu">AAri bizkor galdetzeko euskarria gehitu.</li>
           <li xml:lang="fi">Lisätty tekoälyn pikakyselytuki.</li>
@@ -238,6 +240,7 @@
           <li xml:lang="ca">Afegeix la implementació d'accions IA.</li>
           <li xml:lang="ca-valencia">Afig la implementació d'accions IA.</li>
           <li xml:lang="cs">Přidat podporu pro akce AI.</li>
+          <li xml:lang="de">Unterstützung für KI-Aktionen hinzugefügt.</li>
           <li xml:lang="es">Añadir compatibilidad con acciones de IA.</li>
           <li xml:lang="eu">AA ekintzen euskarria gehitu.</li>
           <li xml:lang="fi">Lisätty tekoälytoimintotuki.</li>
