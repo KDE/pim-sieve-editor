@@ -2,20 +2,21 @@
 # SPDX-FileCopyrightText: 2016, 2018, 2020, 2022 Frederik Schwarzer <schwarzer@kde.org>
 # SPDX-FileCopyrightText: 2022-2023 Frank Steinmetzger <dev-kde@felsenfleischer.de>
 # SPDX-FileCopyrightText: 2024 Johannes Obermayr <johannesobermayr@gmx.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: sieveeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2024-12-28 23:24+0100\n"
-"Last-Translator: Johannes Obermayr <johannesobermayr@gmx.de>\n"
+"PO-Revision-Date: 2026-12-13 18:31+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.03.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -30,7 +31,7 @@ msgstr "kde-i18n-de@kde.org"
 #: apps/main.cpp:53
 #, kde-format
 msgid "Copyright © 2013-%1 sieveeditor authors"
-msgstr "Copyright © 2013-%1 Sieveeditor-Autoren"
+msgstr "© 2013–%1 Sieveeditor-Autoren"
 
 #: apps/main.cpp:56
 #, kde-format
@@ -74,7 +75,7 @@ msgstr "Es wurden keine Einstellungen gefunden."
 #: importwizard/importimapsettingprogresspage.cpp:95
 #, kde-format
 msgid "Import settings from %1…"
-msgstr "Einstellungen von %1 importieren …"
+msgstr "Einstellungen von %1 importieren …"
 
 #: importwizard/importimapsettingprogresspage.cpp:97
 #, kde-format
@@ -103,7 +104,7 @@ msgstr "Import-Einstellungen auswählen"
 #: importwizard/importimapsettingwizard.cpp:37
 #, kde-format
 msgid "Import in Progress…"
-msgstr "Importvorgang läuft …"
+msgstr "Importvorgang läuft …"
 
 #: importwizard/importimapsettingwizard.cpp:43
 #, kde-format
@@ -114,18 +115,18 @@ msgstr "Fertigstellen"
 #, kde-format
 msgid "Impossible to create a new sieve script: invalid arguments."
 msgstr ""
+"Es ist nicht möglich, ein neues Sieve-Skript zu erstellen: Ungültige "
+"Argumente."
 
 #: internaltoolsjob/addnewscripttoolinternaljob.cpp:39
 #, kde-format
 msgid "Impossible to create a new sieve script."
-msgstr ""
+msgstr "Es ist nicht möglich, ein neues Sieve-Skript zu erstellen."
 
 #: internaltoolsjob/addnewscripttoolinternaljob.cpp:51
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create New Script…"
+#, kde-format
 msgid "Create New Sieve Script named \"%1\""
-msgstr "Neues Skript erstellen …"
+msgstr "Neues Sieve-Skript namens „%1“ erstellen"
 
 #: serversievelistwidget.cpp:76
 #, kde-format
@@ -238,7 +239,7 @@ msgstr "Editor"
 #: sieveeditorconfiguredialog.cpp:79
 #, kde-format
 msgid "Accessibility"
-msgstr ""
+msgstr "Zugangshilfen"
 
 #: sieveeditorconfiguredialog.cpp:96
 #, kde-format
@@ -249,13 +250,13 @@ msgstr "Benutzer-Feedback"
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
-msgstr "Einrichten …"
+msgstr "Einrichten …"
 
 #: sieveeditorconfigureserverpage.cpp:24
 #, kde-format
 msgctxt "@action:button"
 msgid "Import Sieve Settings…"
-msgstr "Sieve-Einstellungen importieren …"
+msgstr "Sieve-Einstellungen importieren …"
 
 #: sieveeditorconfigureserverwidget.cpp:55
 #, kde-format
@@ -272,7 +273,7 @@ msgstr "Sieve-Server entfernen"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Speech To Text"
-msgstr ""
+msgstr "Spracheingabe aktivieren"
 
 #: sieveeditoremptytabwidgetlabel.cpp:24
 #, kde-format
@@ -348,7 +349,7 @@ msgstr "Hochladen"
 #, kde-format
 msgctxt "@action"
 msgid "Add Sieve Server…"
-msgstr "Sieve-Server hinzufügen …"
+msgstr "Sieve-Server hinzufügen …"
 
 #: sieveeditormainwindow.cpp:211
 #, kde-format
@@ -360,13 +361,13 @@ msgstr "Skript löschen"
 #, kde-format
 msgctxt "@action"
 msgid "Create New Script…"
-msgstr "Neues Skript erstellen …"
+msgstr "Neues Skript erstellen …"
 
 #: sieveeditormainwindow.cpp:223
 #, kde-format
 msgctxt "@action"
 msgid "Edit Script…"
-msgstr "Skript bearbeiten …"
+msgstr "Skript bearbeiten …"
 
 #: sieveeditormainwindow.cpp:228
 #, kde-format
@@ -384,25 +385,25 @@ msgstr "Liste aktualisieren"
 #, kde-format
 msgctxt "@action"
 msgid "Go to Line…"
-msgstr "Gehe zu Zeile …"
+msgstr "Gehe zu Zeile …"
 
 #: sieveeditormainwindow.cpp:256
 #, kde-format
 msgctxt "@action"
 msgid "Import…"
-msgstr "Importieren …"
+msgstr "Importieren …"
 
 #: sieveeditormainwindow.cpp:262
 #, kde-format
 msgctxt "@action"
 msgid "Share…"
-msgstr "Teilen …"
+msgstr "Teilen …"
 
 #: sieveeditormainwindow.cpp:270
 #, kde-format
 msgctxt "@action"
 msgid "Check Spelling…"
-msgstr "Rechtschreibprüfung …"
+msgstr "Rechtschreibprüfung …"
 
 #: sieveeditormainwindow.cpp:276
 #, kde-format
@@ -414,7 +415,7 @@ msgstr "Syntax überprüfen"
 #, kde-format
 msgctxt "@action"
 msgid "Create Rules Graphically…"
-msgstr "Regeln grafisch erstellen …"
+msgstr "Regeln grafisch erstellen …"
 
 #: sieveeditormainwindow.cpp:286
 #, kde-format
@@ -438,7 +439,7 @@ msgstr "&Lesezeichen"
 #, kde-format
 msgctxt "@action"
 msgid "Debug Sieve Script…"
-msgstr "Fehlersuche in Sieve-Skript …"
+msgstr "Fehlersuche in Sieve-Skript …"
 
 #: sieveeditormainwindow.cpp:329
 #, kde-format
@@ -450,12 +451,12 @@ msgstr "Zeilenumbruch"
 #, kde-format
 msgctxt "@action"
 msgid "Import IMAP Settings…"
-msgstr "IMAP-Einstellungen importieren …"
+msgstr "IMAP-Einstellungen importieren …"
 
 #: sieveeditormainwindow.cpp:376
 #, kde-format
 msgid "What's new"
-msgstr ""
+msgstr "Neuigkeiten"
 
 #: sieveeditormainwindow.cpp:400
 #, kde-format
@@ -485,7 +486,8 @@ msgstr "(Deaktiviert) %1"
 #: sieveeditorpagewidget.cpp:53
 #, kde-format
 msgid "Uploading script to server for checking it, please wait…"
-msgstr "Das Skript wird zur Prüfung auf den Server hochgeladen. Bitte warten …"
+msgstr ""
+"Das Skript wird zur Überprüfung auf den Server hochgeladen. Bitte warten …"
 
 #: sieveeditorpagewidget.cpp:146
 #, kde-format
@@ -799,13 +801,13 @@ msgstr "Leer"
 #: ui/sieveeditorconfigureserverwidget.ui:29
 #, kde-format
 msgid "Add…"
-msgstr "Hinzufügen …"
+msgstr "Hinzufügen …"
 
 #. i18n: ectx: property (text), widget (QPushButton, modifyServer)
 #: ui/sieveeditorconfigureserverwidget.ui:36
 #, kde-format
 msgid "Modify…"
-msgstr "Ändern …"
+msgstr "Ändern …"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeServer)
 #: ui/sieveeditorconfigureserverwidget.ui:43

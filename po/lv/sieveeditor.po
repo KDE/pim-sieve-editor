@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the pim-sieve-editor package.
 #
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: pim-sieve-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-11-24 14:49+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,7 +32,7 @@ msgstr "toms.trasuns@posteo.net"
 #: apps/main.cpp:53
 #, kde-format
 msgid "Copyright © 2013-%1 sieveeditor authors"
-msgstr "Autortiesības © 2013—%1 „sieveeditor“ autori"
+msgstr "Autortiesības © 2013–%1 „sieveeditor“ autori"
 
 #: apps/main.cpp:56
 #, kde-format
@@ -75,12 +76,12 @@ msgstr "Iestatījumi nav atrasti."
 #: importwizard/importimapsettingprogresspage.cpp:95
 #, kde-format
 msgid "Import settings from %1…"
-msgstr "Importē iestatījumus no „%1“..."
+msgstr "Importē iestatījumus no „%1“…"
 
 #: importwizard/importimapsettingprogresspage.cpp:97
 #, kde-format
 msgid "Import settings from %1 done"
-msgstr "Iestatījumu importēšana no „%1“ nav izdevusies"
+msgstr "Iestatījumu importēšana no „%1“ ir pabeigta"
 
 #: importwizard/importimapsettingsearchpage.cpp:22
 #, kde-format
@@ -141,7 +142,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "Authentication method"
 msgid "Clear text"
-msgstr "Vienkāršs teksts"
+msgstr "Atklāts teksts"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, imapAuthenticationCombo)
 #: serversievesettings.cpp:35 ui/serversievesettings.ui:294
@@ -238,7 +239,7 @@ msgstr "Piekļūstamība"
 #: sieveeditorconfiguredialog.cpp:96
 #, kde-format
 msgid "User Feedback"
-msgstr "Lietotāja atgriezeniskā saite"
+msgstr "Lietotāja atsauksmes"
 
 #: sieveeditorconfigureserverpage.cpp:19
 #, kde-format
@@ -373,7 +374,7 @@ msgstr "Deaktivēt skriptu"
 #, kde-format
 msgctxt "@action"
 msgid "Refresh List"
-msgstr "Pārlādēt sarakstu"
+msgstr "Atsvaidzināt sarakstu"
 
 #: sieveeditormainwindow.cpp:239
 #, kde-format
@@ -470,7 +471,7 @@ msgstr "Paslēpt izvēļņu joslu"
 #: sieveeditormanagesievewidget.cpp:38
 #, kde-format
 msgid "No Sieve URL configured"
-msgstr "Nav konfigurēta neviena „Sieve“ URL"
+msgstr "Nav konfigurēts neviens „Sieve“ URL"
 
 #: sieveeditormanagesievewidget.cpp:43
 #, kde-format
@@ -485,7 +486,7 @@ msgstr "Augšupielādē skriptu uz serveri, lai to pārbaudītu. Uzgaidiet…"
 #: sieveeditorpagewidget.cpp:146
 #, kde-format
 msgid "The Sieve script was successfully uploaded."
-msgstr "„Sieve“ skripts ir augšupielādēts"
+msgstr "„Sieve“ skripts ir veiksmīgi augšupielādēts."
 
 #: sieveeditorpagewidget.cpp:158
 #, kde-format
@@ -557,7 +558,7 @@ msgstr "&Rediģēt"
 #: sieveeditorui.rc:36
 #, kde-format
 msgid "View"
-msgstr "Skatīt"
+msgstr "Skats"
 
 #. i18n: ectx: Menu (settings)
 #: sieveeditorui.rc:45
@@ -581,7 +582,7 @@ msgstr "&Palīdzība"
 #: sieveeditorui.rc:70
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Pamata rīkjosla"
+msgstr "Galvenā rīkjosla"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
 #: ui/serversievesettings.ui:37
@@ -696,7 +697,7 @@ msgstr ""
 "savienojumu uzreiz pēc savienošanās;</span></p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif'; font-weight:600;\">Nekas</span><span style=\" font-"
+"family:'Sans Serif'; font-weight:600;\">Nav</span><span style=\" font-"
 "family:'Sans Serif';\"> savienosies ar portu 143, bet nepārslēgsies uz drošu "
 "savienojumu. Šo iestatījumu lietot neiesakām.</span></p></body></html>"
 
@@ -722,7 +723,7 @@ msgstr "Šifrēšana:"
 #: ui/serversievesettings.ui:196
 #, kde-format
 msgid "None"
-msgstr "Nekas"
+msgstr "Nav"
 
 #. i18n: ectx: property (text), widget (QRadioButton, sslRadio)
 #: ui/serversievesettings.ui:209
