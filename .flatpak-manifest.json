@@ -161,12 +161,12 @@
             ]
         },
         {
-            "name": "akonadi-mime",
+            "name": "kimap",
             "buildsystem": "cmake-ninja",
             "sources": [
                 {
                     "type": "git",
-                    "url": "https://invent.kde.org/pim/akonadi-mime.git",
+                    "url": "https://invent.kde.org/pim/kimap.git",
                     "branch": "master"
                 }
             ],
@@ -175,12 +175,12 @@
             ]
         },
         {
-            "name": "kimap",
+            "name": "akonadi-mime",
             "buildsystem": "cmake-ninja",
             "sources": [
                 {
                     "type": "git",
-                    "url": "https://invent.kde.org/pim/kimap.git",
+                    "url": "https://invent.kde.org/pim/akonadi-mime.git",
                     "branch": "master"
                 }
             ],
