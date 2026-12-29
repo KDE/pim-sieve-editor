@@ -25,7 +25,9 @@
 #include <QStackedWidget>
 #include <QTabBar>
 
+#if HAVE_TEXT_AUTOGENERATE_TEXT
 #include "sieveeditortoolinternalinterface.h"
+#endif
 
 using namespace Qt::Literals::StringLiterals;
 namespace
