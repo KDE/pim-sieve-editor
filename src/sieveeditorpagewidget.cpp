@@ -103,12 +103,25 @@ void SieveEditorPageWidget::setCurrentUrl(const QUrl &url)
     mCurrentURL = url;
 }
 
-void SieveEditorPageWidget::slotGetResult(KManageSieve::SieveJob *, bool success, const QString &script, bool isActive)
+void SieveEditorPageWidget::slotGetResult(KManageSieve::SieveJob *job, bool success, const QString &script, bool isActive)
 {
-    mSieveEditorWidget->setReadOnly(false);
     if (!success) {
+        const QString msg = job->errorString();
+        if (!msg.isEmpty()) {
+            KMessageBox::error(this,
+                               i18n("Getting the Sieve script failed.\n"
+                                    "The server responded:\n%1",
+                                    msg),
+                               i18nc("@title:window", "Sieve Error"));
+        } else {
+            KMessageBox::error(this,
+                               i18n("Getting the Sieve script failed.\n"
+                                    "unknown reason\n"),
+                               i18nc("@title:window", "Sieve Error"));
+        }
         return;
     }
+    mSieveEditorWidget->setReadOnly(false);
     mSieveEditorWidget->setScriptName(mCurrentURL.fileName());
     mSieveEditorWidget->setScript(script, true);
     mWasActive = isActive;
