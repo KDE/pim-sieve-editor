@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2024-11-23 12:12+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -314,12 +314,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "Tools > Import IMAP settings"
 
-#: sieveeditormainwidget.cpp:647
+#: sieveeditormainwidget.cpp:649
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "Script was modified. Do you want to save before closing?"
 
-#: sieveeditormainwidget.cpp:648
+#: sieveeditormainwidget.cpp:650
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
@@ -483,15 +483,14 @@ msgstr "(Disabled) %1"
 msgid "Uploading script to server for checking it, please wait…"
 msgstr "Uploading script to server for checking it, please wait…"
 
-#: sieveeditorpagewidget.cpp:146
-#, kde-format
-msgid "The Sieve script was successfully uploaded."
-msgstr "The Sieve script was successfully uploaded."
-
-#: sieveeditorpagewidget.cpp:158
-#, kde-format
+#: sieveeditorpagewidget.cpp:112
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "The server responded:\n"
+#| "%1"
 msgid ""
-"Uploading the Sieve script failed.\n"
+"Getting the Sieve script failed.\n"
 "The server responded:\n"
 "%1"
 msgstr ""
@@ -499,13 +498,42 @@ msgstr ""
 "The server responded:\n"
 "%1"
 
-#: sieveeditorpagewidget.cpp:161 sieveeditorpagewidget.cpp:166
+#: sieveeditorpagewidget.cpp:115 sieveeditorpagewidget.cpp:120
+#: sieveeditorpagewidget.cpp:174 sieveeditorpagewidget.cpp:179
 #, kde-format
 msgctxt "@title:window"
 msgid "Sieve Error"
 msgstr "Sieve Error"
 
-#: sieveeditorpagewidget.cpp:164
+#: sieveeditorpagewidget.cpp:118
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "unknown reason\n"
+msgid ""
+"Getting the Sieve script failed.\n"
+"unknown reason\n"
+msgstr ""
+"Uploading the Sieve script failed.\n"
+"unknown reason\n"
+
+#: sieveeditorpagewidget.cpp:159
+#, kde-format
+msgid "The Sieve script was successfully uploaded."
+msgstr "The Sieve script was successfully uploaded."
+
+#: sieveeditorpagewidget.cpp:171
+#, kde-format
+msgid ""
+"Uploading the Sieve script failed.\n"
+"The server responded:\n"
+"%1"
+msgstr ""
+"Uploading the Sieve script failed.\n"
+"The server responded:\n"
+"%1"
+
+#: sieveeditorpagewidget.cpp:177
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -514,18 +542,18 @@ msgstr ""
 "Uploading the Sieve script failed.\n"
 "unknown reason\n"
 
-#: sieveeditorpagewidget.cpp:176
+#: sieveeditorpagewidget.cpp:189
 #, kde-format
 msgid "Script '%1' is new. Do you want to save it?"
 msgstr "Script '%1' is new. Do you want to save it?"
 
-#: sieveeditorpagewidget.cpp:177 sieveeditorpagewidget.cpp:190
+#: sieveeditorpagewidget.cpp:190 sieveeditorpagewidget.cpp:203
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Script"
 msgstr "Save Script"
 
-#: sieveeditorpagewidget.cpp:189
+#: sieveeditorpagewidget.cpp:202
 #, kde-format
 msgid "Script '%1' was changed. Do you want to save it ?"
 msgstr "Script '%1' was changed. Do you want to save it ?"

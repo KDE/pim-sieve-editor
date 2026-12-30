@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sieveeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-05 21:02+0300\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
+"PO-Revision-Date: 2026-12-29 20:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -140,7 +140,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "Authentication method"
 msgid "Clear text"
-msgstr "Metni temizle"
+msgstr "Düz metin"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, imapAuthenticationCombo)
 #: serversievesettings.cpp:35 ui/serversievesettings.ui:294
@@ -312,12 +312,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "Araçlar → IMAP Ayarları İçe Aktar"
 
-#: sieveeditormainwidget.cpp:647
+#: sieveeditormainwidget.cpp:649
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "Betik değiştirilmiş. Kapatmadan önce kaydetmek istiyor musunuz?"
 
-#: sieveeditormainwidget.cpp:648
+#: sieveeditormainwidget.cpp:650
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
@@ -481,12 +481,46 @@ msgstr "(Kapatılmış) %1"
 msgid "Uploading script to server for checking it, please wait…"
 msgstr "Denetleme için betik sunucuya yükleniyor, lütfen bekleyin…"
 
-#: sieveeditorpagewidget.cpp:146
+#: sieveeditorpagewidget.cpp:112
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "The server responded:\n"
+#| "%1"
+msgid ""
+"Getting the Sieve script failed.\n"
+"The server responded:\n"
+"%1"
+msgstr ""
+"Sieve betiği yükleme başarısız oldu.\n"
+"Sunucu yanıtı:\n"
+"%1"
+
+#: sieveeditorpagewidget.cpp:115 sieveeditorpagewidget.cpp:120
+#: sieveeditorpagewidget.cpp:174 sieveeditorpagewidget.cpp:179
+#, kde-format
+msgctxt "@title:window"
+msgid "Sieve Error"
+msgstr "Sieve Hatası"
+
+#: sieveeditorpagewidget.cpp:118
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "unknown reason\n"
+msgid ""
+"Getting the Sieve script failed.\n"
+"unknown reason\n"
+msgstr ""
+"Sieve betiği yükleme başarısız oldu.\n"
+"bilinmeyen sebep\n"
+
+#: sieveeditorpagewidget.cpp:159
 #, kde-format
 msgid "The Sieve script was successfully uploaded."
 msgstr "Sieve betiği başarıyla gönderildi."
 
-#: sieveeditorpagewidget.cpp:158
+#: sieveeditorpagewidget.cpp:171
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -497,13 +531,7 @@ msgstr ""
 "Sunucu yanıtı:\n"
 "%1"
 
-#: sieveeditorpagewidget.cpp:161 sieveeditorpagewidget.cpp:166
-#, kde-format
-msgctxt "@title:window"
-msgid "Sieve Error"
-msgstr "Sieve Hatası"
-
-#: sieveeditorpagewidget.cpp:164
+#: sieveeditorpagewidget.cpp:177
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -512,18 +540,18 @@ msgstr ""
 "Sieve betiği yükleme başarısız oldu.\n"
 "bilinmeyen sebep\n"
 
-#: sieveeditorpagewidget.cpp:176
+#: sieveeditorpagewidget.cpp:189
 #, kde-format
 msgid "Script '%1' is new. Do you want to save it?"
 msgstr "“%1” betiği yeni. Kaydetmek istiyor musunuz?"
 
-#: sieveeditorpagewidget.cpp:177 sieveeditorpagewidget.cpp:190
+#: sieveeditorpagewidget.cpp:190 sieveeditorpagewidget.cpp:203
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Script"
 msgstr "Betiği Kaydet"
 
-#: sieveeditorpagewidget.cpp:189
+#: sieveeditorpagewidget.cpp:202
 #, kde-format
 msgid "Script '%1' was changed. Do you want to save it ?"
 msgstr "“%1” betiği değiştirilmiş. Kaydetmek istiyor musunuz?"

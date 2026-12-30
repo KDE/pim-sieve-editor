@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sieveeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-12-13 18:31+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -319,12 +319,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "Extras > IMAP-Einstellungen importieren"
 
-#: sieveeditormainwidget.cpp:647
+#: sieveeditormainwidget.cpp:649
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "Das Skript wurde geändert. Möchten Sie es vor dem Schließen speichern?"
 
-#: sieveeditormainwidget.cpp:648
+#: sieveeditormainwidget.cpp:650
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
@@ -489,12 +489,46 @@ msgid "Uploading script to server for checking it, please wait…"
 msgstr ""
 "Das Skript wird zur Überprüfung auf den Server hochgeladen. Bitte warten …"
 
-#: sieveeditorpagewidget.cpp:146
+#: sieveeditorpagewidget.cpp:112
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "The server responded:\n"
+#| "%1"
+msgid ""
+"Getting the Sieve script failed.\n"
+"The server responded:\n"
+"%1"
+msgstr ""
+"Hochladen des Sieve-Scripts ist fehlgeschlagen.\n"
+"Die Antwort des Servers lautet:\n"
+"%1"
+
+#: sieveeditorpagewidget.cpp:115 sieveeditorpagewidget.cpp:120
+#: sieveeditorpagewidget.cpp:174 sieveeditorpagewidget.cpp:179
+#, kde-format
+msgctxt "@title:window"
+msgid "Sieve Error"
+msgstr "Sieve-Fehler"
+
+#: sieveeditorpagewidget.cpp:118
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "unknown reason\n"
+msgid ""
+"Getting the Sieve script failed.\n"
+"unknown reason\n"
+msgstr ""
+"Hochladen des Sieve-Scripts ist fehlgeschlagen.\n"
+"Unbekannte Ursache\n"
+
+#: sieveeditorpagewidget.cpp:159
 #, kde-format
 msgid "The Sieve script was successfully uploaded."
 msgstr "Das Sieve-Skript wurde erfolgreich hochgeladen."
 
-#: sieveeditorpagewidget.cpp:158
+#: sieveeditorpagewidget.cpp:171
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -505,13 +539,7 @@ msgstr ""
 "Die Antwort des Servers lautet:\n"
 "%1"
 
-#: sieveeditorpagewidget.cpp:161 sieveeditorpagewidget.cpp:166
-#, kde-format
-msgctxt "@title:window"
-msgid "Sieve Error"
-msgstr "Sieve-Fehler"
-
-#: sieveeditorpagewidget.cpp:164
+#: sieveeditorpagewidget.cpp:177
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -520,18 +548,18 @@ msgstr ""
 "Hochladen des Sieve-Scripts ist fehlgeschlagen.\n"
 "Unbekannte Ursache\n"
 
-#: sieveeditorpagewidget.cpp:176
+#: sieveeditorpagewidget.cpp:189
 #, kde-format
 msgid "Script '%1' is new. Do you want to save it?"
 msgstr "Das Skript „%1“ ist neu. Möchten Sie es speichern?"
 
-#: sieveeditorpagewidget.cpp:177 sieveeditorpagewidget.cpp:190
+#: sieveeditorpagewidget.cpp:190 sieveeditorpagewidget.cpp:203
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Script"
 msgstr "Skript speichern"
 
-#: sieveeditorpagewidget.cpp:189
+#: sieveeditorpagewidget.cpp:202
 #, kde-format
 msgid "Script '%1' was changed. Do you want to save it ?"
 msgstr "Das Skript „%1“ wurde geändert. Möchten Sie es speichern?"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-10-06 08:28+0200\n"
 "Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -324,14 +324,14 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "Сервис > Импортировать параметры IMAP"
 
-#: sieveeditormainwidget.cpp:647
+#: sieveeditormainwidget.cpp:649
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr ""
 "Сценарий был изменён.\n"
 "Сохранить его перед закрытием?"
 
-#: sieveeditormainwidget.cpp:648
+#: sieveeditormainwidget.cpp:650
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
@@ -495,12 +495,46 @@ msgstr "(Отключён) %1"
 msgid "Uploading script to server for checking it, please wait…"
 msgstr "Сохранение сценария на сервере для проверки, подождите…"
 
-#: sieveeditorpagewidget.cpp:146
+#: sieveeditorpagewidget.cpp:112
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "The server responded:\n"
+#| "%1"
+msgid ""
+"Getting the Sieve script failed.\n"
+"The server responded:\n"
+"%1"
+msgstr ""
+"Не удалось сохранить сценарий Sieve на сервере.\n"
+"Ответ сервера:\n"
+"%1"
+
+#: sieveeditorpagewidget.cpp:115 sieveeditorpagewidget.cpp:120
+#: sieveeditorpagewidget.cpp:174 sieveeditorpagewidget.cpp:179
+#, kde-format
+msgctxt "@title:window"
+msgid "Sieve Error"
+msgstr "Ошибка Sieve"
+
+#: sieveeditorpagewidget.cpp:118
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "unknown reason\n"
+msgid ""
+"Getting the Sieve script failed.\n"
+"unknown reason\n"
+msgstr ""
+"Не удалось сохранить сценарий Sieve на сервере.\n"
+"Причина неизвестна\n"
+
+#: sieveeditorpagewidget.cpp:159
 #, kde-format
 msgid "The Sieve script was successfully uploaded."
 msgstr "Сценарий Sieve успешно сохранён на сервере."
 
-#: sieveeditorpagewidget.cpp:158
+#: sieveeditorpagewidget.cpp:171
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -511,13 +545,7 @@ msgstr ""
 "Ответ сервера:\n"
 "%1"
 
-#: sieveeditorpagewidget.cpp:161 sieveeditorpagewidget.cpp:166
-#, kde-format
-msgctxt "@title:window"
-msgid "Sieve Error"
-msgstr "Ошибка Sieve"
-
-#: sieveeditorpagewidget.cpp:164
+#: sieveeditorpagewidget.cpp:177
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -526,18 +554,18 @@ msgstr ""
 "Не удалось сохранить сценарий Sieve на сервере.\n"
 "Причина неизвестна\n"
 
-#: sieveeditorpagewidget.cpp:176
+#: sieveeditorpagewidget.cpp:189
 #, kde-format
 msgid "Script '%1' is new. Do you want to save it?"
 msgstr "Сценарий «%1» — новый. Сохранить его?"
 
-#: sieveeditorpagewidget.cpp:177 sieveeditorpagewidget.cpp:190
+#: sieveeditorpagewidget.cpp:190 sieveeditorpagewidget.cpp:203
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Script"
 msgstr "Сохранение сценария"
 
-#: sieveeditorpagewidget.cpp:189
+#: sieveeditorpagewidget.cpp:202
 #, kde-format
 msgid "Script '%1' was changed. Do you want to save it ?"
 msgstr ""

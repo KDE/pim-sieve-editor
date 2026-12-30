@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pim-sieve-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-10-06 09:38+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -317,12 +317,12 @@ msgctxt "Action is from tools menu, import IMAP settings"
 msgid "Tools > Import IMAP settings"
 msgstr "Eines > Importa la configuració de l'IMAP"
 
-#: sieveeditormainwidget.cpp:647
+#: sieveeditormainwidget.cpp:649
 #, kde-format
 msgid "Script was modified. Do you want to save before closing?"
 msgstr "L'script ha canviat. Voleu desar-lo abans de tancar?"
 
-#: sieveeditormainwidget.cpp:648
+#: sieveeditormainwidget.cpp:650
 #, kde-format
 msgctxt "@title:window"
 msgid "Close script"
@@ -487,12 +487,46 @@ msgid "Uploading script to server for checking it, please wait…"
 msgstr ""
 "S'està pujant l'script al servidor per a comprovar-lo, espereu un moment…"
 
-#: sieveeditorpagewidget.cpp:146
+#: sieveeditorpagewidget.cpp:112
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "The server responded:\n"
+#| "%1"
+msgid ""
+"Getting the Sieve script failed.\n"
+"The server responded:\n"
+"%1"
+msgstr ""
+"Ha fallat la pujada de l'script de «Sieve».\n"
+"El servidor ha contestat:\n"
+"%1"
+
+#: sieveeditorpagewidget.cpp:115 sieveeditorpagewidget.cpp:120
+#: sieveeditorpagewidget.cpp:174 sieveeditorpagewidget.cpp:179
+#, kde-format
+msgctxt "@title:window"
+msgid "Sieve Error"
+msgstr "Error de «Sieve»"
+
+#: sieveeditorpagewidget.cpp:118
+#, fuzzy, kde-format
+#| msgid ""
+#| "Uploading the Sieve script failed.\n"
+#| "unknown reason\n"
+msgid ""
+"Getting the Sieve script failed.\n"
+"unknown reason\n"
+msgstr ""
+"Ha fallat la pujada de l'script de «Sieve».\n"
+"Motiu desconegut\n"
+
+#: sieveeditorpagewidget.cpp:159
 #, kde-format
 msgid "The Sieve script was successfully uploaded."
 msgstr "L'script de «Sieve» s'ha pujat correctament."
 
-#: sieveeditorpagewidget.cpp:158
+#: sieveeditorpagewidget.cpp:171
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -503,13 +537,7 @@ msgstr ""
 "El servidor ha contestat:\n"
 "%1"
 
-#: sieveeditorpagewidget.cpp:161 sieveeditorpagewidget.cpp:166
-#, kde-format
-msgctxt "@title:window"
-msgid "Sieve Error"
-msgstr "Error de «Sieve»"
-
-#: sieveeditorpagewidget.cpp:164
+#: sieveeditorpagewidget.cpp:177
 #, kde-format
 msgid ""
 "Uploading the Sieve script failed.\n"
@@ -518,18 +546,18 @@ msgstr ""
 "Ha fallat la pujada de l'script de «Sieve».\n"
 "Motiu desconegut\n"
 
-#: sieveeditorpagewidget.cpp:176
+#: sieveeditorpagewidget.cpp:189
 #, kde-format
 msgid "Script '%1' is new. Do you want to save it?"
 msgstr "L'script «%1» és nou. Voleu desar-lo?"
 
-#: sieveeditorpagewidget.cpp:177 sieveeditorpagewidget.cpp:190
+#: sieveeditorpagewidget.cpp:190 sieveeditorpagewidget.cpp:203
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Script"
 msgstr "Desa l'script"
 
-#: sieveeditorpagewidget.cpp:189
+#: sieveeditorpagewidget.cpp:202
 #, kde-format
 msgid "Script '%1' was changed. Do you want to save it ?"
 msgstr "L'script «%1» ha canviat. Voleu desar-lo?"
