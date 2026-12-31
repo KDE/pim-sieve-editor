@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: pim-sieve-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:13+0000\n"
-"PO-Revision-Date: 2026-10-06 08:05-0300\n"
+"PO-Revision-Date: 2026-12-30 03:31-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -487,17 +487,13 @@ msgid "Uploading script to server for checking it, please wait…"
 msgstr "Enviando o script para o servidor verificar, aguarde…"
 
 #: sieveeditorpagewidget.cpp:112
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "The server responded:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "The server responded:\n"
 "%1"
 msgstr ""
-"O envio do script Sieve falhou.\n"
+"Falha ao obter o script Sieve.\n"
 "O servidor respondeu:\n"
 "%1"
 
@@ -509,16 +505,13 @@ msgid "Sieve Error"
 msgstr "Erro do Sieve"
 
 #: sieveeditorpagewidget.cpp:118
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "unknown reason\n"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "unknown reason\n"
 msgstr ""
-"O envio do script Sieve falhou.\n"
-"Motivo desconhecido\n"
+"Falha ao obter o script Sieve.\n"
+"motivo desconhecido\n"
 
 #: sieveeditorpagewidget.cpp:159
 #, kde-format

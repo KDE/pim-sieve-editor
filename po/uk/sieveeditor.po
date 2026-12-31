@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: sieveeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:13+0000\n"
-"PO-Revision-Date: 2026-10-06 08:55+0300\n"
+"PO-Revision-Date: 2026-12-30 21:58+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -488,17 +488,13 @@ msgid "Uploading script to server for checking it, please wait…"
 msgstr "Вивантажуємо скрипт на сервер для перевірки, будь ласка, зачекайте…"
 
 #: sieveeditorpagewidget.cpp:112
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "The server responded:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "The server responded:\n"
 "%1"
 msgstr ""
-"Не вдалося вивантажити скрипт фільтрування.\n"
+"Не вдалося отримати скрипт фільтрування.\n"
 "Відповідь сервера:\n"
 "%1"
 
@@ -510,15 +506,12 @@ msgid "Sieve Error"
 msgstr "Помилка фільтрування"
 
 #: sieveeditorpagewidget.cpp:118
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "unknown reason\n"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "unknown reason\n"
 msgstr ""
-"Не вдалося вивантажити скрипт фільтрування.\n"
+"Не вдалося отримати скрипт фільтрування.\n"
 "Причину не відома.\n"
 
 #: sieveeditorpagewidget.cpp:159

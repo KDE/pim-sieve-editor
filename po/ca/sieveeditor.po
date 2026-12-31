@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: pim-sieve-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:13+0000\n"
-"PO-Revision-Date: 2026-10-06 09:38+0200\n"
+"PO-Revision-Date: 2026-12-30 17:28+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -488,17 +488,13 @@ msgstr ""
 "S'està pujant l'script al servidor per a comprovar-lo, espereu un moment…"
 
 #: sieveeditorpagewidget.cpp:112
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "The server responded:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "The server responded:\n"
 "%1"
 msgstr ""
-"Ha fallat la pujada de l'script de «Sieve».\n"
+"Ha fallat l'obtenció de l'script de «Sieve».\n"
 "El servidor ha contestat:\n"
 "%1"
 
@@ -510,15 +506,12 @@ msgid "Sieve Error"
 msgstr "Error de «Sieve»"
 
 #: sieveeditorpagewidget.cpp:118
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "unknown reason\n"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "unknown reason\n"
 msgstr ""
-"Ha fallat la pujada de l'script de «Sieve».\n"
+"Ha fallat l'obtenció de l'script de «Sieve».\n"
 "Motiu desconegut\n"
 
 #: sieveeditorpagewidget.cpp:159
