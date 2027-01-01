@@ -1,0 +1,257 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE
+       CVS -->
+  <!ENTITY i18n-kapplication "<application
+>Sieve Düzenleyicisi</application
+>">
+  <!ENTITY kappname "&i18n-kapplication;">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<book id="sieveeditor" lang="&language;">
+
+<bookinfo id="sieveeditorinfo">
+
+<title
+>&i18n-kapplication; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2013</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2016‒04‒14</date>
+<releaseinfo
+>Uygulamalar 16.04</releaseinfo>
+
+<abstract>
+<para
+>&i18n-kapplication;, bir posta sunucusunda e-posta süzmek için kullanılan Sieve betikleri için bir düzenleyicidir. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>Sieve</keyword>
+</keywordset>
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+<para
+>&i18n-kapplication;, bir posta sunucusunda e-posta süzmek için kullanılan <ulink url="https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)"
+>Sieve</ulink
+> betikleri için bir düzenleyicidir.</para>
+
+<sect1 id="using-kapp">
+<title
+>&i18n-kapplication; Kullanımı</title>
+
+<para
+>&i18n-kapplication;, aşağıdaki görevler için bir &GUI; sağlar:</para>
+
+<itemizedlist>
+<listitem
+><para
+>Sieve sunucularınızı yönetme</para
+></listitem>
+<listitem
+><para
+>Betikleri karşıya yükleme, içe aktarma, devre dışı bırakma ve betik listesini yenileme</para
+></listitem>
+<listitem
+><para
+>Sieve betikleri oluşturma ve düzenleme</para
+></listitem>
+<listitem
+><para
+>Betikleri içe aktarma ve paylaşma</para
+></listitem>
+<listitem
+><para
+>Betik söz dizimini denetleme, betikleri kendiliğinden oluşturma ve betiklerde hata ayıklama</para
+></listitem>
+</itemizedlist>
+
+<para
+>&i18n-kapplication;, Akonadi veya &kmail; olmadan da kullanılabilir; yalnızca Sieve betiklerini destekleyen bir posta sunucusu gerekir.</para>
+
+<para
+>&plasma-desktop; kullanıyorsanız parolalar &kwallet5; içinde depolanır</para>
+
+<sect2 id="first-start">
+<title
+>İlk Başlatma</title>
+<para
+>&i18n-kapplication; ilk kez başlatıldığında sunucu yapılandırması iletişim kutusu görüntülenir.</para>
+<screenshot>
+<screeninfo
+>Sunucu Yapılandırması</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="first-start.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Sunucu Yapılandırması</phrase>
+          </textobject>
+        </mediaobject>
+</screenshot>
+<para
+>Bu iletişim kutusunda posta sunucularınızı ekleyebilir, değiştirebilir ve kaldırabilirsiniz.</para>
+<para
+>Bu görevler için sonradan <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Sunucu Ekle</guimenuitem
+></menuchoice
+> ögesini veya yapılandırma iletişim kutusunu kullanabilirsiniz.</para>
+<para
+>&i18n-kapplication; bir sonraki başlatılışında, sunuculardaki tüm kullanılabilir betikleri kendiliğinden getirir.</para>
+</sect2>
+
+<sect2 id="script-edit">
+<title
+>Betik Düzenleme</title>
+<para
+>Düzenleyici, kendiliğinden tamamlamayı ve söz dizimi vurgulamasını destekler.</para>
+<screenshot>
+<screeninfo
+>Betik Düzenleme</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="script-edit.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Betik Düzenleme</phrase>
+          </textobject>
+        </mediaobject>
+</screenshot>
+
+</sect2>
+
+<sect2 id="script-tools">
+<title
+>Betik Araçları</title>
+
+<para
+><guimenu
+>Araçlar</guimenu
+> menüsündeki eylemler; betiklerinizin söz dizimini denetlemenizi, betikleri kendiliğinden oluşturmanızı ve hatalarını ayıklamanızı sağlar.</para>
+
+<screenshot>
+<screeninfo
+>Betikleri kendiliğinden oluştur</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="script-tools.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Betikleri kendiliğinden oluştur</phrase>
+          </textobject>
+        </mediaobject>
+</screenshot>
+</sect2>
+
+<sect2 id="script-help">
+<title
+>Tümleşik Yardım</title>
+
+<para
+>Tümleşik yardım desteğini kullanarak Sieve dilinin bir anahtar sözcüğüne &RMB; ile tıklayabilirsiniz. Ardından belgelendirmenin ilgili bölümü İnternet’ten indirilir ve <guilabel
+>Yardım</guilabel
+> sekmesinde görüntülenir.</para>
+<screenshot>
+<screeninfo
+>Tümleşik Yardım</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="script-help.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Tümleşik Yardım</phrase>
+          </textobject>
+        </mediaobject>
+</screenshot>
+</sect2>
+
+</sect1>
+
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-kapplication;</para>
+<para
+>Program telif hakkı 2013–2017 &Laurent.Montel; &Laurent.Montel.mail; </para>
+<para
+>Belgelendirme telif hakkı &copy; &Laurent.Montel; &Laurent.Montel.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
