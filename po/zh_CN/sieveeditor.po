@@ -478,19 +478,12 @@ msgid "Uploading script to server for checking it, please wait…"
 msgstr "正在将脚本上传到服务器以检查，请稍候…"
 
 #: sieveeditorpagewidget.cpp:112
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "The server responded:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "The server responded:\n"
 "%1"
 msgstr ""
-"上传 Sieve 脚本失败。\n"
-"服务器回应：\n"
-"%1"
 
 #: sieveeditorpagewidget.cpp:115 sieveeditorpagewidget.cpp:120
 #: sieveeditorpagewidget.cpp:174 sieveeditorpagewidget.cpp:179
@@ -500,16 +493,11 @@ msgid "Sieve Error"
 msgstr "Sieve 错误"
 
 #: sieveeditorpagewidget.cpp:118
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "unknown reason\n"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "unknown reason\n"
 msgstr ""
-"上传 Sieve 脚本失败。\n"
-"原因未知\n"
 
 #: sieveeditorpagewidget.cpp:159
 #, kde-format

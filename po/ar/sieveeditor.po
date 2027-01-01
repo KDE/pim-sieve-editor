@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:13+0000\n"
-"PO-Revision-Date: 2026-10-31 17:17+0400\n"
+"PO-Revision-Date: 2026-12-31 08:43+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -480,17 +480,13 @@ msgid "Uploading script to server for checking it, please wait…"
 msgstr "يرفع سكربتًا إلى الخادم لفحص، رجاءً انتظر…"
 
 #: sieveeditorpagewidget.cpp:112
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "The server responded:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "The server responded:\n"
 "%1"
 msgstr ""
-"فشل رفع سكربت الغربال.\n"
+"فشل جلب سكربت الغربال.\n"
 "ردّ الخادم بِ‍:\n"
 "%1"
 
@@ -502,15 +498,12 @@ msgid "Sieve Error"
 msgstr "خطأ في الغربال"
 
 #: sieveeditorpagewidget.cpp:118
-#, fuzzy, kde-format
-#| msgid ""
-#| "Uploading the Sieve script failed.\n"
-#| "unknown reason\n"
+#, kde-format
 msgid ""
 "Getting the Sieve script failed.\n"
 "unknown reason\n"
 msgstr ""
-"فشل رفع سكربت الغربال.\n"
+"فشل جلب سكربت الغربال.\n"
 "السّبب مجهول\n"
 
 #: sieveeditorpagewidget.cpp:159
