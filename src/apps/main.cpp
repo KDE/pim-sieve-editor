@@ -1,5 +1,5 @@
 /*
-   SPDX-FileCopyrightText: 2013-2026 Laurent Montel <montel@kde.org>
+   SPDX-FileCopyrightText: 2013-2027 Laurent Montel <montel@kde.org>
 
    SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -50,7 +50,7 @@ int main(int argc, char **argv)
     KStyleManager::initStyle();
     KLocalizedString::setApplicationDomain(QByteArrayLiteral("sieveeditor"));
     KAboutData aboutData = KAboutData::fromAppStreamForApplication();
-    aboutData.setCopyrightStatement(i18n("Copyright © 2013-%1 sieveeditor authors", QStringLiteral("2026")));
+    aboutData.setCopyrightStatement(i18n("Copyright © 2013-%1 sieveeditor authors", QStringLiteral("2027")));
     aboutData.setVersion(SIEVEEDITOR_VERSION);
     aboutData.setComponentName(u"sieveeditor"_s);
     aboutData.addAuthor(i18nc("@info:credit", "Laurent Montel"), i18n("Maintainer"), QStringLiteral("montel@kde.org"));
