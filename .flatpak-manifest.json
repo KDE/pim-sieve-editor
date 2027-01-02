@@ -108,33 +108,6 @@
             ]
         },
         {
-            "name": "qtkeychain",
-            "buildsystem": "cmake-ninja",
-            "builddir": true,
-            "cleanup": [
-                "mkspecs"
-            ],
-            "config-opts": [
-                "-DCMAKE_INSTALL_LIBDIR=/app/lib",
-                "-DLIB_INSTALL_DIR=/app/lib",
-                "-DBUILD_TRANSLATIONS=NO",
-                "-DBUILD_WITH_QT6=ON"
-            ],
-            "sources": [
-                {
-                    "type": "archive",
-                    "url": "https://github.com/frankosterfeld/qtkeychain/archive/0.15.0.tar.gz",
-                    "sha256": "f4254dc8f0933b06d90672d683eab08ef770acd8336e44dfa030ce041dc2ca22",
-                    "x-checker-data": {
-                        "type": "anitya",
-                        "project-id": 4138,
-                        "stable-only": true,
-                        "url-template": "https://github.com/frankosterfeld/qtkeychain/archive/$version.tar.gz"
-                    }
-                }
-            ]
-        },
-        {
             "name": "mailtransport",
             "buildsystem": "cmake-ninja",
             "sources": [
@@ -182,20 +155,6 @@
                     "type": "git",
                     "url": "https://invent.kde.org/pim/akonadi-mime.git",
                     "branch": "master"
-                }
-            ],
-            "config-opts": [
-                "-DBUILD_TESTING=OFF"
-            ]
-        },
-        {
-            "name": "ktexttemplate",
-            "buildsystem": "cmake-ninja",
-            "sources": [
-                {
-                    "type": "git",
-                    "url": "https://invent.kde.org/frameworks/ktexttemplate.git",
-                    "tag": "v6.30.0"
                 }
             ],
             "config-opts": [
